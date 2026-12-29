@@ -479,7 +479,7 @@
 - Fingerabdruck und Gesichtsscan
 > Es braucht verschiedene Kategorien, hier Wissen und Besitz. Die übrigen Paare stammen jeweils aus derselben Kategorie.
 ? 11.4 | Eine Mitarbeiterin hat dreimal die Abteilung gewechselt und noch alle alten Rechte. Welches Risiko ist das?
-+ Rechteansammlung
++ Rechteanhäufung
 - Verwaistes Konto
 - Prompt Injection
 - Funktionstrennung
@@ -514,3 +514,75 @@
 - Provisionierung
 - Authentifizierung
 > Rezertifizierung ist die regelmäßige Überprüfung vergebener Rechte.
+? 1.1 | Welche zwei Eigenschaften zeichnen die integrierte Datenhaltung aus?
++ Redundanzfreie Daten und gleichzeitiger Echtzeitzugriff
+- Mehrfache Speicherung und tägliche Sicherung
+- Getrennte Datenbanken und einheitliche Oberfläche
+- Papierlose Ablage und manuelle Freigabe
+> Daten werden nur einmal gespeichert, und alle greifen gleichzeitig in Echtzeit auf sie zu.
+? 1.5 | Welche zwei Ziele haben CRM-Maßnahmen laut Vorlesung?
++ Kundenbindung steigern und Lifetime Value maximieren
+- Lagerbestand senken und Lieferzeit verkürzen
+- Lieferanten bewerten und Einkaufspreise senken
+- Personalkosten senken und Prozesse dokumentieren
+> Der Lifetime Value steht für das Umsatzvolumen eines Kunden. Einkaufspreise und Lieferanten gehören zum SRM.
+? 1.2 | Ein Unternehmen verbindet nur Einkauf und Lager, alle anderen Bereiche bleiben außen vor. Welcher Umfang der Integration ist das?
++ Partiell
+- Vollständig
+- Horizontal
+- Zwischenbetrieblich
+> Der Umfang ist vollständig oder partiell. Horizontal ist eine Richtung, zwischenbetrieblich eine Reichweite.
+? 3.6 | In welcher Schicht eines ERP-Systems findet das Customizing statt?
++ Adaptionsschicht
+- Applikationsschicht
+- Benutzungsschicht
+- Datenhaltungsschicht
+> Die Adaptionsschicht macht aus der Standardsoftware ein unternehmensspezifisches System.
+? 3.8 | „Die Funktionen bauen aufeinander auf.“ Welches Merkmal eines Geschäftsprozesses ist das?
++ Zeitlich-sachlogisch
+- Zielorientiert
+- Arbeitsteilig
+- Redundanzfrei
+> Zielorientiert heißt, dass die Funktionen einem betriebswirtschaftlichen Ziel dienen, arbeitsteilig, dass verschiedene Beteiligte sie ausführen.
+? 4.10 | Welche Schicht einer EAI-Lösung liegt ganz unten?
++ Physisches Netzwerk
+- Adapter
+- Nachrichtenmanagement
+- Prozessmanagement
+> Von oben nach unten: Prozessmanagement, Nachrichtenmanagement, Adapter, physisches Netzwerk.
+? 4.6 | Welche vier Integrationsgegenstände nennt die Vorlesung bei der EAI?
++ Daten, Funktionen, Objekte, Prozesse
+- Daten, Menschen, Kosten, Prozesse
+- Hardware, Software, Netzwerk, Daten
+- Kunden, Lieferanten, Produkte, Preise
+> Diese vier Gegenstände kann die Informationsdrehscheibe verbinden.
+? 4.4 | Warum ersetzt die Bank im Vorlesungsbeispiel ihre alte Kontoführung nicht einfach?
++ Zu viel investiert und zu hohes Risiko bei Kernprozessen
+- Weil es für Banken keine neue Software gibt
+- Weil COBOL gesetzlich vorgeschrieben ist
+- Weil Geldautomaten keine Kontodaten brauchen
+> Statt zu ersetzen, wird die Altanwendung über EAI weiterverwendet und schrittweise modernisiert.
+? 6.5 | Welches Problemfeld wird bei der Nutzung von BI am häufigsten genannt?
++ Unzureichende Datenqualität
+- Mangelnde Performance
+- Zu wenig BI-Expertise
+- Kein Sponsor im Top-Management
+> Die Datenqualität liegt mit 38 % der Nennungen vorn, vor der fehlenden BI-Strategie mit 33 %.
+? 8.4 | Welche zwei Prinzipien nach Newman unterstützen REST und FastAPI vor allem?
++ Details verbergen und Konsument zuerst
+- Dezentralisieren und Ausfälle eingrenzen
+- Automatisierung kultivieren und umfassend überwachen
+- Geschäftskonzepte modellieren und dezentralisieren
+> Zugriff nur über die API verbirgt Details, die automatische Dokumentation hilft den Konsumenten.
+? 10.7 | Der Assistent legt eine Bestellung über 12.000 € erst an, nachdem ein Mensch sie bestätigt hat. Welche Form ist das?
++ Agent handelt nach Freigabe
+- Agent schlägt vor
+- Agent handelt selbst
+- Reines LLM
+> Bei „Agent schlägt vor“ würde der Mensch selbst handeln, bei „Agent handelt selbst“ würde er nur informiert.
+? 11.10 | Warum darf ein Access-Token nie in Protokolldateien stehen?
++ Wer es besitzt, kann es nutzen
+- Es ist zu lang für Protokolle
+- Es enthält das Passwort des Nutzers
+- Es wird dadurch ungültig
+> Bearer heißt Inhaber: Der Besitz genügt für den Zugriff. Ein Passwort steht nicht im Token.

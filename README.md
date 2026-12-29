@@ -4,7 +4,7 @@ Lernseite für die UBIS-Klausur (betriebliche Anwendungssysteme): 137 Fragen zum
 
 **Seite öffnen:** https://shabrayan.github.io/ubis-klausurtrainer/
 
-Die Lösungen sind mit KI erstellt und keine offiziellen Musterlösungen. Solange sie nicht mit den Vorlesungsunterlagen abgeglichen sind, stehen sie auf der Seite als „vorläufig“.
+Die Lösungen sind mit KI nach den Vorlesungsfolien erstellt und nennen jeweils die Foliennummer. Sie sind keine offiziellen Musterlösungen. Foliensatz 7 (CRM) ist noch nicht abgeglichen und steht auf der Seite als „vorläufig“.
 
 Lernfortschritt und eigene Antworten bleiben im jeweiligen Browser.
 

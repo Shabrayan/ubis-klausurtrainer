@@ -1,0 +1,202 @@
+@1.1 | 11
+a) Integrierte Datenhaltung bedeutet: Daten, die losgelöst vom eigentlichen Produkt in betriebswirtschaftlichen Softwaresystemen gespeichert sind, werden **nur einmal abgespeichert** und **allen, die sie brauchen, in gleicher Art und Weise zur Verfügung gestellt**.
+b) - **Redundanzfreie Aufbewahrung** der Daten, zum Beispiel von Mengen, Preisen und Produkten.
+- **Gleichzeitiger Echtzeitzugriff** auf sich verändernde Dateninhalte.
+@1.2 | 13
+a) **Reichweite, Richtung, Gegenstand und Umfang.**
+b) - **Richtung:** horizontal und vertikal.
+- **Umfang:** vollständig und partiell.
+c) Zum Beispiel **innerbetrieblich** und **zwischenbetrieblich**. Ebenfalls richtig sind bereichsbezogen und funktionsübergreifend.
+@1.3 | 15–16
+a) Informationssysteme umfassen **mehr als nur die technische Dimension**. Wer sie effizient einsetzen will, muss auch die **Organisation** und das **Management** verstehen, denn alle drei zusammen formen das System.
+b) - **Organisation:** zum Beispiel Organisationsstruktur, Verfahrensrichtlinien, Politik und Kultur.
+- **Management:** zum Beispiel Situationen interpretieren, Entscheidungen finden und Aktionspläne aufstellen.
+- **Technik:** IT als Hilfsmittel, um Veränderungen zu bewältigen, also Eingabe, Verarbeitung und Ausgabe von Daten.
+@1.4 | 20
+a) SCM ist das **Management eines Wertschöpfungsnetzwerks**. Es koordiniert die strategische und langfristige Zusammenarbeit verschiedener Parteien einer Lieferkette oder eines Liefernetzwerks, um Produkte gemeinsam zu entwickeln, herzustellen und logistisch zu koordinieren.
+b) SRM ist **beschaffungsorientiert** und unterstützt die Beziehung und die Prozesse **mit den Lieferanten**. SCM betrachtet dagegen das ganze Netzwerk mit allen Parteien, SRM nur die Beschaffungsseite.
+@1.5 | 20–21
+a) CRM ist **absatzorientiert** und zielt auf die **Bedürfnisse und die Zufriedenheit der Kunden** ab.
+b) - **Steigerung der Kundenbindung.**
+- **Maximierung des Lifetime Values**, also des Umsatzvolumens eines Kunden.
+c) CRM blickt absatzorientiert auf die **Kunden**, SRM blickt beschaffungsorientiert auf die **Lieferanten**.
+@1.6 | 13 und 20–21
+a) - **Vorhaben A: SRM**, weil es um die Beziehung und die Prozesse mit den Lieferanten geht.
+- **Vorhaben B: CRM**, weil es um Zufriedenheit und Bindung der Kunden geht, hier der Möbelhäuser.
+- **Vorhaben C: SCM**, weil mehrere Parteien der Lieferkette langfristig zusammenarbeiten.
+b) Die Reichweite ist **zwischenbetrieblich**, weil Zulieferer, Spedition und Möbelhäuser eigene Unternehmen sind und die Integration über die Grenze der Möbelwerk Lindau GmbH hinausgeht.
+@2.1 | 4–5
+a) - **Firmitas (Festigkeit, Stabilität):** Software funktioniert zuverlässig und bleibt an veränderte Anforderungen anpassbar.
+- **Utilitas (Zweckmäßigkeit, Nützlichkeit):** Software erfüllt die gestellten Anforderungen.
+- **Venustas (Schönheit, Ästhetik):** Software hat eine klare, logische Struktur und folgt anerkannten Designregeln.
+b) Die Architektur beschreibt die **fundamentalen Systemstrukturen** eines Systems oder einer Systemlandschaft:
+- **Elemente bzw. Komponenten**, logisch und physikalisch.
+- **Beziehungen** untereinander und zur Umwelt, statisch und dynamisch.
+- **Prinzipien und Muster** für Gestaltung und Weiterentwicklung.
+c) Weil Architektur Entwurfsentscheidungen darstellt, die **wichtig sind und sich später nur schwer revidieren lassen** (nach Martin Fowler).
+@2.2 | 6
+a) - **Geschäftsseite:** Geschäftsarchitektur.
+- **IT-Seite:** Anwendungsarchitektur, Plattformarchitektur und Softwarearchitektur.
+b) - **Geschäftsarchitektur:** legt Aufbauorganisation, Geschäftsprozesse, Daten und Ressourcen fest, um Ziele und Strategie des Unternehmens umzusetzen.
+- **Anwendungsarchitektur:** legt Anwendungen, fachliche Komponenten, Deployment und Datenaustausch fest.
+- **Plattformarchitektur:** legt die technischen Plattformkomponenten und deren Nutzung fest.
+- **Softwarearchitektur:** legt die interne Struktur einzelner Systeme fest, einschließlich Vorgehens- und Konstruktionsprinzipien.
+@2.3 | 10
+a) - **Funktional:** **Was** soll das System leisten? Die Architektur muss die Umsetzbarkeit schaffen.
+- **Nicht-funktional:** **Wie** soll es seine Leistung erbringen? Die Architektur muss die Erfüllung sicherstellen.
+- **Rahmenbedingungen:** **unverhandelbare Vorgaben**, zum Beispiel „Unsere IT-Architektur basiert auf SOA“. Die Architektur muss sie einhalten.
+b) Zum Beispiel **Sicherheit, Verfügbarkeit, Wartbarkeit und Performance bzw. Skalierbarkeit**. Weitere sind Verständlichkeit, Konsistenz, Anpassbarkeit, effizienter Betrieb und Barrierefreiheit.
+c) In **Service Level Agreements (SLAs)**.
+@2.4 | 10–12
+a) **100 % der funktionalen Anforderungen lassen sich auch mit einer völlig unbrauchbaren Architektur umsetzen**, sogar fehlerfrei. Das System wäre dann aber zum Beispiel kaum zu verstehen, zu ändern oder zu warten. Eine gute Architektur muss alle Anforderungen erfüllen, also auch die nicht-funktionalen und die Rahmenbedingungen.
+b) Zum Beispiel:
+- Sie ist **für alle Beteiligten verständlich**.
+- Sie lässt sich **ändern und weiterentwickeln**.
+- Sie ist **wiederverwendbar**.
+Weitere: früh eine Basis für den Austausch, programmtechnisch umsetzbar, auf neue Plattformen migrierbar, sichert künftige Anforderungen ab.
+c) - **Modularisierung:** Das System wird in Komponenten mit klarem Fokus und wenig Überlappung zerlegt.
+- **Information Hiding:** Komponenten kapseln ihr Inneres und sind nur über eine abstrakte Schnittstelle zugänglich.
+- **Layering:** Das System wird in Schichten aufgebaut, zum Beispiel mit getrennter Technologie- und Anwendungsschicht.
+@2.5 | 15–16
+a) Der **Hochbauarchitekt** steht für die Softwarearchitektur: Wie ist ein **einzelnes** Softwaresystem aufgebaut? Der **Stadtplaner** steht für die Unternehmensarchitektur: Er plant keine einzelnen Häuser, sondern **ganze Quartiere**, also das Zusammenwirken vieler Informationssysteme, Geschäftsprozesse, Organisationsstrukturen und Infrastrukturkomponenten.
+b) - **EA** beschreibt das **Zusammenspiel** der geschäftlichen und informationstechnischen Komponenten, Vorgaben und Abläufe im Unternehmen.
+- **EAM** ist das **Planungs- und Steuerungsinstrument** für die strategische Ausrichtung und Weiterentwicklung dieser Geschäfts- und IT-Architektur.
+c) Die EA schafft eine **gemeinsame Sprache** und ist **Vermittler zwischen Fachbereich und IT**.
+@2.6 | 17
+a) Zum Beispiel:
+- **Strategie unterstützen:** Unternehmensstrategie und Business Capabilities bestmöglich durch IT-Funktionen unterstützen.
+- **Richtlinien aufstellen** für das Zusammenspiel von Geschäftsprozessen und Hard- und Softwarekomponenten.
+- **Vom Ist zum Soll planen**, also die Weiterentwicklung zum strategisch begründeten Soll-Zustand.
+Eine vierte Aufgabe ist, EAM mit geeigneten Werkzeugen und Modellen zu betreiben.
+b) Für die **Architektur einzelner Anwendungen**. Das übernehmen Softwarearchitekten.
+@2.7 | 20–21 und 24–25
+a) Sie sind **Ordnungsrahmen** für Unternehmensarchitekturen. Sie unterstützen dabei, alle relevanten Aspekte systematisch zu erfassen, zu beschreiben und weiterzuentwickeln, schaffen einheitliche Begriffe und empfehlen Methoden und teils Werkzeuge.
+b) Es ist eine **Matrix aus Grundfragen und Perspektiven**:
+- **Spalten:** die sechs Grundfragen What, How, Where, Who, When und Why.
+- **Zeilen:** die Perspektiven der Stakeholder Planner, Owner, Designer, Builder und Subcontractor, von abstrakt (Scope) bis konkret (Functioning System).
+Es ist vor allem ein **Klassifikationsschema, kein Vorgehensmodell**.
+c) Kern ist die **Architecture Development Method (ADM)**, ein Zyklus aus Phasen von der Architecture Vision (A) bis zum Architecture Change Management (H). Im Zentrum steht das **Requirements Management**.
+@2.8 | 22–23
+a) - **Zerlegung** der Prozesse **in Sichten**.
+- **Beschreibung auf Abstraktionsebenen.**
+b) Die fünf Sichten sind **Organisations-, Daten-, Funktions-, Leistungs- und Steuerungssicht**. Die **Steuerungssicht verbindet die anderen Sichten**: Sie zeigt Ereignisse, Regeln und den Ablauf, dargestellt als eEPK.
+c) **Fachkonzept → DV-Konzept → Implementierung.** Das Fachkonzept ist betriebswirtschaftlich und IT-unabhängig, das DV-Konzept überträgt es in IT-Begriffe, die Implementierung beschreibt konkrete Hard- und Software.
+@2.9 | 27–29
+a) - **EAM** ist strategisch, ganzheitlich und auf die **künftige Weiterentwicklung** ausgerichtet. Framework: **TOGAF**.
+- **ITSM** ist operativ, detailliert und auf den **aktuellen Betrieb** ausgerichtet. Framework: **ITIL**.
+b) Die TCO betrachtet **alle Kosten eines Systems über seinen gesamten Lebenszyklus**, nicht nur die Einführung.
+c) Drei der vier Blöcke:
+- **Einführungsprojekt** (einmalige Kosten),
+- **Hardware und Software** (Anschaffung und laufend),
+- **Betrieb und Änderungen** (Operations, Upgrades, Verbesserungen),
+- **indirekte Kosten** (zum Beispiel Aufwand der Endanwender).
+@2.10 | 2a: 7–9 und 13
+a) Es beschreibt die **Aufbaustruktur eines Systems, nicht sein Verhalten**. Es ist eine Momentaufnahme des laufenden Systems und besteht aus **Akteuren, Speichern und Kanälen**. Akteure sind aktiv, Speicher und Kanäle passiv.
+b) - **Kommunikationskanal:** verbindet **Akteure untereinander**, transportiert Informationen, speichert sie aber nicht. Notation: kleiner Kreis auf der Verbindung.
+- **Zugriffskanal:** ist **nur zwischen Akteur und Speicher** erlaubt und zeigt die Richtung des Datenflusses (lesen oder schreiben). Notation: Pfeil bzw. Linie ohne Kreis.
+c) **Speicher (rund) sind nur mit Akteuren (eckig) verbunden.** Zwei Speicher hängen also nie direkt aneinander, dazwischen liegt immer ein Akteur.
+@2.11 | 10
+a) - **Aussage A: funktionale Anforderung**, sie sagt, was das Portal leisten soll.
+- **Aussage B: nicht-funktionale Anforderung**, sie sagt, wie es die Leistung erbringen soll (Verfügbarkeit).
+- **Aussage C: Rahmenbedingung**, die Plattform ist eine unverhandelbare Vorgabe.
+b) Zum Beispiel **Sicherheit**: Die Kundendaten sind vor fremdem Zugriff geschützt. Auch Performance oder Barrierefreiheit passen.
+@2.12 | 6 und 17
+a) - **Schwäche A: Anwendungsarchitektur**, es geht um Anwendungen und den Datenaustausch zwischen ihnen.
+- **Schwäche B: Plattformarchitektur**, es geht um technische Plattformkomponenten.
+- **Schwäche C: Geschäftsarchitektur**, es geht um Organisation und Geschäftsprozess.
+- **Schwäche D: Softwarearchitektur**, es geht um die interne Struktur eines einzelnen Systems.
+b) **Softwarearchitekten.** Unternehmensarchitekten sind nicht für die Architektur einzelner Anwendungen zuständig.
+@2.13 | 2a: 8–9
+a) - **A, Mitarbeiterin: Akteur.** Auch Menschen können Akteure sein.
+- **B, Buchungssystem: Akteur.** Es ist aktiv, liest und schreibt.
+- **C, Kundendatenbank: Speicher.** Sie ist passiv und hält Informationen.
+b) A und B verbindet ein **Kommunikationskanal**, denn beide sind Akteure. B und C verbindet ein **Zugriffskanal**, lesend und schreibend.
+@2.14 | 2a: 7–9 und 13
+a) - **Akteure:** Fahrlehrerin, Terminprogramm, Abrechnungsprogramm.
+- **Speicher:** Termindatenbank, Rechnungsablage.
+b) So sieht das Diagramm aus. Pfeil zum Speicher heißt schreiben, Pfeil vom Speicher weg heißt lesen.
+[fmc]
+- Fahrlehrerin – Terminprogramm: Kommunikationskanal, kleiner Kreis auf der Linie.
+- Terminprogramm – Termindatenbank: Zugriffskanal, lesen und schreiben.
+- Abrechnungsprogramm – Termindatenbank: Zugriffskanal, nur lesen.
+- Abrechnungsprogramm – Rechnungsablage: Zugriffskanal, nur schreiben.
+c) Die Regel ist erfüllt: Beide Speicher sind nur mit Akteuren verbunden, kein Speicher hängt direkt an einem anderen. Die beiden Programme tauschen Daten über die **Termindatenbank** aus.
+@3.1 | 5 und 11
+a) **Mehrfacherfassung, inkonsistente Daten, Medienbrüche** und **viele Schnittstellen**.
+b) Statt eines Anwendungssystems je Funktionsbereich laufen die **unternehmensweiten Geschäftsprozesse in einem System**. Alle Bereiche nutzen **eine zentrale Datenbasis** („Single Source of Truth“), in der die Daten redundanzfrei liegen.
+@3.2 | 6
+a) - **Datenintegration:** Mehrere Funktionen nutzen dieselben Daten.
+- **Funktionsintegration:** Aufgaben werden in einem System zusammengeführt und abgestimmt.
+- **Prozessintegration:** Einzelne Aufgaben werden zu einem durchgängigen Prozess verknüpft.
+b) - **Daten:** Einkauf und Kreditorenbuchhaltung nutzen denselben Lieferantenstamm.
+- **Funktionen:** Der Wareneingang erhöht den Bestand und bucht zugleich in der Finanzbuchhaltung.
+- **Prozess:** Von der Bestellanforderung bis zur Zahlung läuft alles ohne Medienbruch.
+@3.3 | 7–8
+a) **Horizontale Integration** verbindet Funktionsbereiche **auf derselben Ebene** entlang der Geschäftsprozesse. **Vertikale Integration** verbindet **die Ebenen**: Operative Daten werden für Planung und Steuerung verdichtet.
+b) - **Horizontal:** Ein Kundenauftrag im Vertrieb löst einen Fertigungsauftrag aus.
+- **Vertikal:** Der Umsatz je Produktlinie wird aus den einzelnen Kundenaufträgen ermittelt.
+c) - **Operativ:** Transaktionssysteme.
+- **Management:** Management-Informationssysteme.
+- **Strategisch:** Führungsinformationssysteme.
+@3.4 | 9
+a) - **MRP (ab den 1960ern):** ermittelt den Materialbedarf aus Stücklisten und Beständen.
+- **MRP II (ab den 1980ern):** zusätzlich Kapazitäten und Geschäftsplanung.
+- **ERP (ab den 1990ern):** alle Ressourcen, also Material, Personal, Kapazitäten, Finanzen und Informationen.
+- **ERP II (ab den 2000ern):** über die Wertschöpfungskette hinweg, offen und komponentenbasiert.
+b) ERP unterstützt die Prozesse **innerhalb** des Unternehmens. ERP II reicht **über die Unternehmensgrenze hinaus** und unterstützt betriebsübergreifende Prozesse mit Partnern der Wertschöpfungskette.
+@3.5 | 11
+a) Ein ERP-System ist eine **modular aufgebaute, integrierte betriebswirtschaftliche Software zur Unterstützung von Geschäftsprozessen**. Die Unternehmensdaten liegen **redundanzfrei in einer zentralen Datenbank**.
+b) Vier der sechs Merkmale:
+- **Standardsoftware**,
+- **modularer Aufbau** mit Teilsystemen je Funktionsbereich,
+- **eine Datenbasis** („Single Source of Truth“),
+- **Konfigurierbarkeit:** Ablaufalternativen werden vor der Nutzung gewählt.
+Dazu kommen Automatisierung (Abläufe über hinterlegte Regeln) und Standardisierung (einheitliche Formate, Begriffe, Belege).
+@3.6 | 13
+a) Von oben nach unten:
+- **Benutzungsschicht:** stellt Benutzeroberfläche und Web-Client bereit.
+- **Adaptionsschicht:** passt das System durch Customizing, Parametrisierung und Workflow an.
+- **Applikationsschicht:** enthält den Applikationskern mit der Fachlogik, Programmierumgebung und User Exits.
+- **Datenhaltungsschicht:** verwaltet die Daten im Datenbankmanagementsystem und bietet Schnittstellen zu anderen Datenbanken.
+b) Die **Adaptionsschicht**, und zwar durch **Customizing, Parametrisierung und Workflow**.
+@3.7 | 16–17
+a) - **Organisationsdaten** (Unternehmensstruktur): zum Beispiel Mandant, Buchungskreis oder Werk.
+- **Stammdaten** (langlebige Objekte): zum Beispiel Kunde, Lieferant oder Material.
+- **Bestandsdaten** (Mengen und Werte): zum Beispiel Lagerbestand oder Kontostand.
+- **Bewegungsdaten** (einzelne Vorgänge): zum Beispiel Bestellung, Kundenauftrag oder Rechnung.
+b) **Langfristig** sind Organisations- und Stammdaten. **Kurzfristig** im laufenden Betrieb entstehen Bestands- und Bewegungsdaten.
+c) Stammdaten bestehen lange und werden oft von mehreren Anwendungen genutzt, und Bewegungsdaten beziehen sich immer auf sie. Ein Fehler **pflanzt sich deshalb in alle Bewegungsdaten fort**, etwa eine falsche Anschrift in jeden Auftrag und jede Rechnung.
+@3.8 | 18
+a) Ein Geschäftsprozess ist ein **Arbeitsablauf aus mehreren Funktionen zur Erledigung einer betrieblichen Aufgabe**. Merkmale:
+- **zeitlich-sachlogisch:** Die Funktionen bauen aufeinander auf.
+- **zielorientiert:** Sie tragen zu einem betriebswirtschaftlichen Ziel bei.
+- **arbeitsteilig:** Verschiedene Beteiligte führen die Funktionen aus.
+b) **Lieferantenauswahl → Bestellung → Wareneingang → Rechnungsprüfung → Zahlung.**
+@3.9 | 20
+a) - **Implizit:** Der Kontrollfluss ist **fest in der Software programmiert**, also im Code verdrahtet. Beispiel: Ein Wareneingang ist erst möglich, wenn eine Bestellung existiert.
+- **Explizit:** Der Prozess liegt **als Modell** vor, etwa in BPMN. Er dient der Dokumentation oder wird von einer Workflow- bzw. Process-Engine ausgeführt.
+b) - **Implizit, Vorteil:** performant.
+- **Implizit, Nachteil:** nur eingeschränkt anpassbar.
+- **Explizit, Vorteil:** Anpassung ohne Eingriff in den Programmcode.
+c) Die **implizite** Form.
+@3.10 | 23
+a) - **On-Premise:** Betrieb im eigenen Rechenzentrum, Anpassbarkeit **sehr hoch**.
+- **Hosting/Private Cloud:** Betrieb im Rechenzentrum eines Dienstleisters mit eigener Instanz, Anpassbarkeit **hoch**.
+- **Public Cloud (SaaS):** Betrieb in der Cloud des Anbieters, geteilt mit anderen Kunden, Anpassbarkeit **gering**, Konfiguration statt Anpassung.
+b) Eine Änderung entsteht im **Entwicklungssystem**, wird im **Testsystem** geprüft und erst dann in das **Produktivsystem** transportiert.
+@3.11 | 16
+a) - **A, Werk Koblenz: Organisationsdaten**, Teil der Unternehmensstruktur.
+- **B, Lieferant Glaswerk Nord: Stammdaten**, langlebiges Objekt.
+- **C, 400 Kisten auf Lager: Bestandsdaten**, eine Menge.
+- **D, Bestellung über 2.000 Flaschen: Bewegungsdaten**, ein einzelner Vorgang.
+b) **Langfristig** angelegt sind A und B. **Im laufenden Betrieb** entstehen C und D.
+@3.12 | 22
+a) - **Wunsch A: Customizing**, ein Nummernkreis ist eine Einstellung ohne Programmierung.
+- **Wunsch B: Erweiterung**, ein Zusatzfeld lässt den Standard unverändert.
+- **Wunsch C: Modifikation**, der Standardcode wird geändert.
+- **Wunsch D: Eigenentwicklung**, die Funktion wird selbst programmiert und dauerhaft selbst gepflegt.
+b) Bei **Wunsch C**, weil eine Änderung am Standardcode bei jedem Release-Wechsel überschrieben oder unverträglich werden kann.
+@3.13 | 19
+a) **Kundenauftrag (B) → Fertigungsauftrag (D) → Lieferschein (C) → Rechnung (A).**
+b) Er lautet über 500 − 300 = **200 Kisten** und entsteht im Bereich **Produktion**, automatisch aus dem Fehlbedarf.
+c) Mit dem Warenausgang **sinkt der Bestand um 500 Kisten** und wird automatisch bewertet und gebucht.

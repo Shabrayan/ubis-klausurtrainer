@@ -1,0 +1,72 @@
+@7.1
+a) Niemand hat ein **vollständiges Bild des Kunden**. Der Vertrieb weiß nichts von der offenen Beschwerde im Service, das Marketing schickt Werbung für ein schon gekauftes Produkt. Der Kunde muss alles mehrfach erzählen, bekommt widersprüchliche Auskünfte und ist unzufrieden, und Verkaufschancen gehen verloren.
+b) CRM führt alle Kundendaten in **einer gemeinsamen Sicht** zusammen und stimmt Marketing, Vertrieb und Service aufeinander ab.
+@7.2
+a) CRM ist eine **kundenorientierte Unternehmensstrategie**, die mit Hilfe von Informationstechnik langfristig profitable Kundenbeziehungen aufbaut und festigt, und zwar durch abgestimmte Konzepte in Marketing, Vertrieb und Service.
+b) **Strategie, Prozesse und Systeme (Informationstechnik).**
+c) Software allein verändert keine Kundenbeziehung. Ohne **Strategie** fehlt das Ziel, ohne angepasste **Prozesse** und beteiligte Menschen wird das System nicht sinnvoll genutzt. Erst das Zusammenspiel wirkt.
+! Zu b) prüfen: Manche Quellen nennen Menschen/Organisation, Prozesse und Technologie.
+@7.3
+a) Das **Unternehmen** hat ein einheitliches Bild vom Kunden: Alle Abteilungen sehen dieselben vollständigen Kundendaten.
+b) Der **Kunde** erlebt das Unternehmen einheitlich: Über alle Kanäle und Ansprechpartner bekommt er abgestimmte, widerspruchsfreie Auskünfte.
+@7.4
+a) **Erstkontakt → Kundenzufriedenheit → Kundenloyalität → Kundenbindung → ökonomischer Erfolg.**
+b) - **Außerhalb:** zum Beispiel Wettbewerbsintensität und Zahl der Alternativen am Markt.
+- **Innerhalb:** zum Beispiel Wechselbarrieren wie Verträge und die Individualität des Angebots.
+c) Zufriedenheit ist die **Voraussetzung für Loyalität und Bindung** und damit für den wirtschaftlichen Erfolg. Zufriedene Kunden kaufen eher wieder, kaufen mehr und empfehlen weiter. Sie garantiert die Bindung aber nicht, denn die moderierenden Faktoren wirken mit.
+@7.5
+a) Der **Wert für den Kunden** ist der Nutzen, den der Kunde aus dem Angebot zieht. Der **Wert des Kunden** ist der Beitrag, den der Kunde zum Erfolg des Unternehmens leistet.
+b) **Nettonutzen = wahrgenommener Nutzen − wahrgenommene Kosten.** Zu den Kosten zählen neben dem Preis auch Zeit, Mühe und Risiko.
+c) - **Direkt:** Umsatz bzw. Deckungsbeitrag des Kunden, auch aus Cross-Selling.
+- **Indirekt:** Referenzwert durch Weiterempfehlung oder Informationswert durch Rückmeldungen.
+@7.6
+a) - **Interessentenmanagement:** aus Interessenten neue Kunden gewinnen.
+- **Kundenbindungsmanagement:** bestehende Kunden halten und ausbauen.
+- **Rückgewinnungsmanagement:** gefährdete oder verlorene Kunden zurückholen.
+b) Zum Beispiel **Anbahnung, Wachstum, Reife und Degeneration (Kündigung)**. Weitere Phasen sind Sozialisation, Gefährdung, Abstinenz und Revitalisierung.
+c) Kunden brauchen **je nach Phase eine andere Betreuung**. Maßnahmen, Kanäle und Budget richten sich nach Phase und Kundenwert, statt alle gleich zu behandeln.
+@7.7
+a) - **Strategische Prozesse** legen Ziele, Zielkunden und CRM-Strategie fest.
+- **Analytische Prozesse** werten Kundendaten aus und liefern Wissen über Kunden.
+- **Operative Prozesse** führen den Kundenkontakt in Marketing, Vertrieb und Service durch.
+b) Die Strategie gibt den Rahmen für das operative Handeln vor. Dabei entstehen Daten, die analysiert werden, und die Ergebnisse **verbessern wiederum Strategie und operative Maßnahmen**.
+@7.8
+a) **Strategische Analyse → Zielsetzung → Strategieentwicklung → Umsetzung → Controlling.**
+b) - **Zielsetzung:** Es wird messbar festgelegt, was CRM erreichen soll, zum Beispiel die Kündigungsquote von 10 % auf 7 % senken.
+- **Controlling:** Es wird geprüft, ob die Ziele erreicht wurden. Bei Abweichungen werden Maßnahmen oder Ziele angepasst.
+c) Es fehlt das Ziel, an dem sich Prozesse und System ausrichten. Das System wird zur **teuren Adressverwaltung**, wird kaum genutzt, und das Projekt scheitert häufig.
+! Zu a) prüfen: Benennung und Reihenfolge der fünf Schritte sind hier nach gängiger Literatur rekonstruiert.
+@7.9
+a) - **Kundensegmentierung:** teilt Kunden in Gruppen mit ähnlichen Merkmalen oder Bedürfnissen.
+- **Kundenbewertung:** bestimmt den Wert einzelner Kunden, etwa mit ABC-Analyse oder Customer Lifetime Value.
+- **Kundenverhaltens- bzw. Zufriedenheitsanalyse:** zeigt, wie Kunden sich verhalten und wie zufrieden sie sind.
+b) - **Warenkorbanalyse:** findet Produkte für Cross-Selling.
+- **Kündigeranalyse (Churn):** erkennt abwanderungsgefährdete Kunden rechtzeitig.
+c) Sie nutzen die **Methoden und die Datenbasis der BI**: Kundendaten liegen in einem Data Warehouse und werden mit OLAP und Data Mining ausgewertet.
+! Zu a) prüfen, welche drei übergreifenden Analysen die Folien nennen. Vor allem die dritte ist hier unsicher.
+@7.10
+a) - **Kommunikatives CRM:** steuert die Kanäle zum Kunden wie Telefon, E-Mail, Web und Filiale.
+- **Operatives CRM:** unterstützt die Abläufe in Marketing, Vertrieb und Service.
+- **Analytisches CRM:** sammelt und analysiert Kundendaten.
+b) Erkenntnisse aus dem analytischen CRM fließen in das operative CRM **zurück**, dort entstehen durch neue Kontakte wieder Daten für die Analyse. Dieser geschlossene Kreislauf verbessert das System laufend.
+c) Im ERP-System liegen **Aufträge, Lieferungen, Rechnungen, Zahlungen und Bestände**. Ohne sie kann der Vertrieb keine Auskunft zum Lieferstatus geben und den Kundenwert nicht berechnen.
+@7.11
+a) - **Angebote:** 400 · 40 % = **160 Leads**.
+- **Abschlüsse:** 400 · 10 % = **40 Leads**.
+b) 60 / 0,10 = **600 Leads**.
+@7.12
+a) - **Vorgang A: Kampagne.**
+- **Vorgang B: Lead.**
+- **Vorgang C: Opportunity.**
+- **Vorgang D: Support.**
+b) - **Marketing:** Kampagne und Lead.
+- **Vertrieb:** Opportunity.
+- **Service:** Support.
+! Zu b) prüfen: Das Lead-Management wird teils auch dem Vertrieb zugeordnet, weil es am Übergang liegt.
+@7.13
+a) - **Person A: Interessentenmanagement.** Sie hat noch nichts gekauft.
+- **Person B: Kundenbindungsmanagement.** Sie ist Kunde, die Beziehung lässt aber nach.
+- **Person C: Rückgewinnungsmanagement.** Sie hat bereits gekündigt.
+b) - **Interessentenmanagement:** neue Kunden gewinnen.
+- **Kundenbindungsmanagement:** bestehende Kunden halten und ausbauen.
+- **Rückgewinnungsmanagement:** verlorene Kunden zurückholen.

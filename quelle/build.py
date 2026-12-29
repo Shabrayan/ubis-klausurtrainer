@@ -1,6 +1,7 @@
 """Baut fragen.json und quiz.json.
 Fragen kommen wortgleich aus dem PDF, Lösungen aus loesungen-*.txt.
-Kopfzeile "@1.1 | F3, S. 12" markiert eine Lösung als an den Folien ausgearbeitet."""
+Kopfzeile "@1.1 | 11" heißt: ausgearbeitet nach Foliensatz 1, Folie 11 ("2a: 7" = Foliensatz 2a, Folie 7).
+Ohne Angabe gilt die Lösung als vorläufig. Gezählt wird die auf der Folie gedruckte Nummer."""
 import re, json, subprocess, sys, glob, pathlib
 here = pathlib.Path(__file__).parent; out = here.parent
 txt = subprocess.run(['pdftotext','-layout',sys.argv[1],'-'],capture_output=True,text=True,check=True).stdout
@@ -29,6 +30,10 @@ for f in sorted(glob.glob(str(here/'loesungen-*.txt'))):
         elif l.startswith('! '): c['note']=l[2:]
         elif re.match(r'[a-e]\) ',l): assert l[0]=='abcde'[len(c['a'])],(f,l); c['a'].append(l[3:])
         elif l: c['a'][-1]+='\n'+l
+def quelle(i,s):
+    if not s: return ''
+    fs,_,f=s.rpartition(':'); f=f.strip()
+    return f"Foliensatz {fs or i.split('.')[0]}, {'Folien' if re.search('[–, ]',f) else 'Folie'} {f}"
 res=[]
 for q in qs:
     h=join(q['head']); t,_,intro=h.partition(':')
@@ -36,7 +41,7 @@ for q in qs:
     if q['typ']!='T': t,intro=h.rstrip(':'),''
     s=sol.pop(q['id']); assert len(s['a'])==len(q['parts']),(q['id'],len(s['a']),len(q['parts']))
     res.append({'id':q['id'],'satz':int(q['id'].split('.')[0]),'typ':q['typ'],'min':q['min'],'titel':t,'text':intro.strip(),
-      'teile':[{'f':join(p),'l':a} for p,a in zip(q['parts'],s['a'])],'hinweis':s['note'],'quelle':s['src']})
+      'teile':[{'f':join(p),'l':a} for p,a in zip(q['parts'],s['a'])],'hinweis':s['note'],'quelle':quelle(q['id'],s['src'])})
 assert not sol and len(res)==137,(sol.keys(),len(res))
 quiz=[]
 for l in open(here/'quiz.txt',encoding='utf8'):

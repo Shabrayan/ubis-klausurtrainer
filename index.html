@@ -121,7 +121,7 @@ ${pf(262,56,262,125)}${pf(316,126,316,57)}${pf(289,172,289,243)}${pf(212,267,133
 function md(t){let h='',ul=false;for(const l of t.split('\n')){const li=l.startsWith('- ');if(li!==ul){h+=li?'<ul>':'</ul>';ul=li}
  if(l==='[fmc]'){h+=FMC();continue}
  const x=esc(li?l.slice(2):l).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>');h+=li?`<li>${x}</li>`:`<p>${x}</p>`}return h+(ul?'</ul>':'')}
-const stand=q=>q.quelle?`<p class="quelle">Nach den Vorlesungsunterlagen ausgearbeitet: ${esc(q.quelle)}</p>`:`<p class="warn"><b>Vorläufige Lösung.</b> Noch nicht mit den Folien abgeglichen.${q.hinweis?' '+esc(q.hinweis):''}</p>`;
+const stand=q=>q.quelle?`<p class="quelle">Nach den Vorlesungsfolien: ${esc(q.quelle)}</p>`:`<p class="warn"><b>Vorläufige Lösung.</b> Noch nicht mit den Folien abgeglichen.${q.hinweis?' '+esc(q.hinweis):''}</p>`;
 const inSatz=x=>!S.satz||x.satz===S.satz;
 const hashOf=q=>'frage-'+q.id.replace('.','-');
 
@@ -166,7 +166,7 @@ function test(){
  const z=t.z,done=t.w>=0;
  main.innerHTML=`<div class="tr"><i style="width:${(T.i+(done?1:0))/n*100}%"></i></div><p class="meta">Aufgabe ${T.i+1} von ${n} · Foliensatz ${z.satz}</p><h2 style="font-size:clamp(22px,2.8vw,28px);max-width:30em;line-height:1.25">${esc(z.f)}</h2>
  <div class="opts">${t.o.map((o,i)=>`<button data-opt="${i}"${done?' disabled':''} class="${done&&o.ok?'good':done&&i===t.w?'miss':''}"><span>${esc(o.t)}</span>${done&&o.ok?'<span>Richtig</span>':done&&i===t.w?'<span>Falsch</span>':''}</button>`).join('')}</div>
- ${done?`<div class="sol" style="max-width:760px;margin-top:18px" role="status"><p>${esc(z.e)}</p><p><a href="#frage-${z.frage.replace('.','-')}">Zur Klausurfrage ${z.frage}</a></p></div><div class="bar"><button class="p" id="weiter" data-do="tnext">${T.i<n-1?'Weiter':'Ergebnis zeigen'}</button></div>`:''}`;
+ ${done?`<div class="sol" style="max-width:760px;margin-top:18px" role="status"><p>${esc(z.e)}</p><p><a href="#frage-${z.frage.replace('.','-')}">Zur Klausurfrage ${z.frage}</a>${F.find(q=>q.id===z.frage)?.quelle?'':' · noch nicht mit den Folien abgeglichen'}</p></div><div class="bar"><button class="p" id="weiter" data-do="tnext">${T.i<n-1?'Weiter':'Ergebnis zeigen'}</button></div>`:''}`;
  if(done)$('weiter').focus({preventScroll:true});
 }
 
@@ -245,7 +245,7 @@ async function start(d){
  if(d&&d.S)S=Object.assign(S,d.S);
  try{const g=async u=>{const r=await fetch(u);if(!r.ok)throw 0;return r.json()};[F,Q]=await Promise.all([g('fragen.json'),g('quiz.json')])}
  catch{main.innerHTML='<h2>Die Fragen konnten nicht geladen werden</h2><p>Lade die Seite neu. Hilft das nicht, prüfe deine Internetverbindung.</p>';return}
- const k=F.filter(q=>q.quelle).length;$('stand').textContent=k===F.length?'Alle Lösungen sind mit den Vorlesungsunterlagen abgeglichen.':`Bisher sind ${k} von ${F.length} Lösungen mit den Vorlesungsunterlagen abgeglichen.`;
+ const k=F.filter(q=>q.quelle).length;$('stand').textContent=k===F.length?'Alle Lösungen sind mit den Vorlesungsunterlagen abgeglichen.':`${k} von ${F.length} Lösungen sind nach den Vorlesungsfolien ausgearbeitet. Vorläufig sind noch: Foliensatz ${[...new Set(F.filter(q=>!q.quelle).map(q=>q.satz))].join(', ')}.`;
  liste();if(d){if(d.R)R=d.R;suche=d.suche||'';if(d.T)T=d.T}
  route();if(d&&d.offen&&view==='ueben'){offen=true;ueben()}
 }

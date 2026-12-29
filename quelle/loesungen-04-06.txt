@@ -1,0 +1,214 @@
+@4.1 | 3
+a) **Integrierte Standardsoftware** wie ein ERP-System hat eine gemeinsame Datenbasis und **gemeinsame** Daten, Funktionen, Verfahren, Abläufe und Oberflächen. **Unabhängige Anwendungssysteme** haben **jeweils eigene** Daten, Funktionen, Verfahren, Abläufe und Oberflächen.
+b) EAI setzt bei **bestehenden, unabhängig entwickelten Systemen** an und verbindet sie **nachträglich** miteinander.
+@4.2 | 4
+a) - **Ex ante:** Die Integration wird bereits **beim Entwurf** der Systeme vorgesehen.
+- **Ex post:** Bestehende, unabhängig entwickelte Systeme werden **nachträglich** integriert.
+b) Das ERP-System „aus einem Guss“ ist **ex ante**, die EAI ist **ex post**.
+@4.3 | 5
+a) **Technische Integration** heißt, Geschäftsdaten **über Schnittstellen auszutauschen**, zum Beispiel Kunden, Preise und Aufträge. **Semantische Integration** heißt, dass die **Bedeutung** übereinstimmt: von Feldern, Feldwerten und Softwarefunktionen.
+b) Ein System führt Mengen in „PC“ (piece), ein anderes in „EA“ (each). **Beides meint „Stück“**, aber ohne Zuordnung erkennen die Systeme das nicht, und die Mengen passen nicht zusammen.
+c) IT-Landschaften sind historisch gewachsen: viele Systeme verschiedener Hersteller mit eigener Datenbank, eigenen Datenstrukturen und eigener Bedeutung der Daten. **Erst technische und semantische Integration zusammen** machen Systeme wirklich integriert, und beides muss für jede Verbindung geklärt werden.
+@4.4 | 8–9
+a) Die Kontoführung ist eine **eigenentwickelte COBOL-Anwendung** auf zentralen Servern, gebaut für den Kassenschalter. Später kommen **Geldautomaten** und **Internetbanking** hinzu, die ebenfalls auf die Konten zugreifen müssen. Die Technik hat sich stark gewandelt, deshalb ist der **Zugriff auf die alte Anwendung schwierig**.
+b) - **Alte Anwendung ersetzen.** Dagegen spricht: Die Investition in die Altanwendung ist oft zu hoch, um sie aufzugeben, und das Projektrisiko bei Kernprozessen ist hoch.
+- **Alte Anwendung weiterverwenden.** Dafür spricht: EAI-Produkte und -Methoden überwinden die Technologiehürden, und die Altanwendung lässt sich schrittweise modernisieren.
+@4.5 | 11
+a) Ziel ist, **heterogene betriebliche Anwendungen**, die nicht von vornherein für eine Zusammenarbeit entworfen wurden, mithilfe einer nachrichtenorientierten Middleware zu einer **kooperativen Anwendungslandschaft** zusammenzuführen.
+b) EAI ist ein Konzept für **umfassende Anwendungsintegration**, innerbetrieblich oder zwischenbetrieblich. Dazu gehört, die unternehmensweite Integration mit Methoden, Hilfsmitteln und EAI-Software zu **planen, umzusetzen und zu steuern**. Die Software allein reicht also nicht.
+c) - **Ursprünglich:** Datenintegration über Nachrichten und Adapter.
+- **Ab den 2000er-Jahren zusätzlich:** systemübergreifende Funktionsaufrufe, Geschäftsprozesse und Zusatzdienste.
+@4.6 | 12
+a) **Jede Anwendung wird nur einmal angebunden**, und zwar an die zentrale Drehscheibe und nicht an alle anderen Anwendungen. Die Drehscheibe vermittelt zwischen ihnen.
+b) - **Neue betriebswirtschaftliche Lösungen** entstehen mit wenig Programmieraufwand auf Basis bestehender Systeme.
+- Sie ist **nicht auf unternehmensinterne Systeme beschränkt**.
+c) **Daten, Funktionen, Objekte und Prozesse.**
+@4.7 | 13
+a) Drei der fünf Ziele:
+- **Flexible Organisation** durch nachhaltig anpassbare IT-Infrastrukturen.
+- **Merger & Acquisitions:** große Kosteneinsparungen bei der Integration übernommener Unternehmen.
+- **Integrationsfähigkeit:** Weitere Systeme lassen sich leichter anbinden.
+Die anderen beiden sind Standards (Kosten sparen durch Einheitlichkeit) und Investitionsschutz.
+b) **Bestehende Systeme werden in einer Integrationsumgebung langfristig weiter genutzt**, statt sie zu ersetzen.
+@4.8 | 14
+a) - **Kosten:** Daten werden nur einmal eingegeben.
+- **Zeit:** Abläufe werden schneller, und es gibt weniger Medienbrüche.
+- **Qualität:** Die Datenqualität steigt, weil Redundanz durch Mehrfacheingabe entfällt.
+b) - **Komponenten lassen sich wiederverwenden.**
+- **Weniger Punkt-zu-Punkt-Schnittstellen.**
+Ebenfalls richtig: Altsysteme bleiben unverändert, Komponenten sind ex post integrierbar.
+@4.9 | 16
+a) - **Punkt-zu-Punkt:** Systeme werden bedarfsgetrieben über spezifische Schnittstellen direkt verbunden.
+- **Bus:** Die Integrationsfunktionen liegen dezentral in den angebundenen Einheiten (verteilte Architektur).
+- **Hub & Spoke:** Ein zentraler Hub stellt die Infrastrukturdienste, die Systeme sind über standardisierte Schnittstellen angebunden.
+b) - **Punkt-zu-Punkt:** Vorteil: einfach bei wenigen Systemen. Nachteil: enge Kopplung und viele Schnittstellen, n · (n − 1) / 2, dadurch hoher Wartungsaufwand.
+- **Bus:** Vorteil: wenige Schnittstellen, flexibel bei Performance und Verfügbarkeit. Nachteil: redundante Infrastrukturfunktionen, und die dezentralen Einheiten müssen koordiniert werden.
+- **Hub & Spoke:** Vorteil: wenige Schnittstellen, neue Systeme sind leicht anzubinden. Nachteil: hoher initialer Aufwand, und der Hub kann Engpass oder Single Point of Failure sein.
+@4.10 | 18–19
+a) - **Prozessmanagement:** Prozesse modellieren und Abläufe steuern.
+- **Nachrichtenmanagement (Middleware):** Nachrichten transformieren, verwalten und synchronisieren, Transaktionen kontrollieren.
+- **Adapter:** mit genau einer Anwendung über API oder Wrapper kommunizieren.
+- **Physisches Netzwerk:** Konnektivität herstellen.
+b) Sie übernehmen **System- und Dienstmanagement, Identitätsmanagement und Administrationswerkzeuge**. Sie wirken **über alle Schichten**.
+c) - **Prozessmanagement:** zum Beispiel Camunda, Flowable oder n8n.
+- **Nachrichtenmanagement:** zum Beispiel RabbitMQ, Apache Kafka oder Apache ActiveMQ.
+@4.11 | 6 und 16–17
+a) - **Punkt-zu-Punkt:** 5 · 4 / 2 = **10 Schnittstellen**.
+- **Hub & Spoke:** **5 Schnittstellen**.
+b) - **Punkt-zu-Punkt:** 10 · 50.000 € = **500.000 €**.
+- **Hub & Spoke:** 5 · 50.000 € = **250.000 €**.
+c) - **Punkt-zu-Punkt:** 10 · 10.000 € = **100.000 € pro Jahr**.
+- **Hub & Spoke:** 5 · 10.000 € = **50.000 € pro Jahr**.
+@4.12 | 5 und 18
+a) - **Unterschied A: semantisch.** Derselbe Feldwert bedeutet einmal Cent und einmal Euro.
+- **Unterschied B: technisch.** Die Systeme haben verschiedene Schnittstellen.
+- **Unterschied C: semantisch.** Der Begriff „Kunde“ hat zwei Bedeutungen.
+b) **Ein Adapter.** Er kommuniziert mit genau einer Anwendung über deren API. Das Prozessmanagement steuert dagegen Abläufe über mehrere Systeme.
+@4.13 | 16–17
+a) - **Punkt-zu-Punkt:** 4 · 3 / 2 = **6 Schnittstellen**.
+- **Hub & Spoke:** **4 Schnittstellen**.
+b) - **Punkt-zu-Punkt:** 7 · 6 / 2 = **21 Schnittstellen**.
+- **Hub & Spoke:** **7 Schnittstellen**.
+c) **Hub & Spoke**, weil mit drei neuen Systemen nur 3 Schnittstellen hinzukommen (von 4 auf 7), bei Punkt-zu-Punkt dagegen 15 (von 6 auf 21).
+@5.1 | 2 und 25
+a) Dieselbe Anwendung läuft auf einem Rechner und auf dem anderen nicht, weil sich die **Umgebungen unterscheiden**. Im Beispiel der Vorlesung ist auf dem Testserver Python zu alt, und auf dem Produktionsserver fehlt das PDF-Werkzeug.
+b) Container **bündeln eine Anwendung mit allen Abhängigkeiten**. Dadurch läuft sie auf jedem Rechner gleich.
+@5.2 | 4–5
+a) Eine **VM** bringt ein **eigenes, vollständiges Betriebssystem** mit und läuft auf einem Hypervisor. **Container teilen sich den Kernel des Hosts** und enthalten nur Anwendung und Bibliotheken.
+b) - **VM:** meist mehrere Gigabyte groß, Start in Minuten.
+- **Container:** oft einige Megabyte bis wenige hundert Megabyte groß, Start in Sekunden.
+@5.3 | 5
+a) Container haben einen **gemeinsamen Kernel** und sind nur als Prozesse getrennt. Jede VM hat dagegen einen **eigenen Kernel**. Ein Problem im gemeinsamen Kernel kann deshalb alle Container betreffen.
+b) - **VM:** verschiedene Betriebssysteme oder strikte Trennung.
+- **Container:** Anwendungen und Dienste ausliefern, Testumgebungen, Microservices.
+c) In Rechenzentren und Clouds laufen **Container häufig selbst in virtuellen Maschinen**. Man kombiniert also beides.
+@5.4 | 6
+a) Zum Beispiel:
+- **gleiche Umgebung** von der Entwicklung bis zum Betrieb,
+- **Bereitstellung in Sekunden** statt Stunden,
+- **viele Instanzen parallel**, gut skalierbar.
+Weitere: Abhängigkeiten sind im Image gebündelt, großes Angebot fertiger Images.
+b) Zum Beispiel:
+- **schwächere Isolation** als bei einer VM,
+- **Daten gehen ohne Volume** mit dem Container **verloren**,
+- **viele Container brauchen Orchestrierung**.
+Weitere: Images aus unbekannter Quelle sind ein Sicherheitsrisiko, unter Windows und macOS läuft eine Linux-VM mit.
+@5.5 | 8
+a) - **Image:** unveränderliche Vorlage aus Programm, Bibliotheken und Konfiguration.
+- **Container:** laufende Instanz eines Images, ein isolierter Prozess.
+- **Registry:** Ablage zum Teilen von Images, zum Beispiel Docker Hub.
+b) - **Dockerfile:** Bauanleitung, aus der ein Image entsteht.
+- **Volume:** dauerhafter Speicher außerhalb des Containers.
+c) **Ein Image verhält sich zum Container wie eine Klasse zum Objekt.**
+@5.6 | 9
+a) Aus dem **Dockerfile** entsteht mit **docker build** ein **Image**. Daraus startet **docker run** einen **Container**. Aus einem Image lassen sich beliebig viele Container starten, sie ändern ihr Image nicht.
+b) **docker push** lädt ein Image in eine Registry hoch, **docker pull** lädt es von dort herunter.
+c) **Selbst** bauen die meisten Unternehmen nur ihre **eigenen Anwendungen**. **Datenbanken, Middleware und Webserver** kommen fertig aus der Registry.
+@5.7 | 10
+a) Unten liegen die **schreibgeschützten Image-Schichten**: Basis-Image, Bibliotheken und Anwendungscode. Darüber liegt die **beschreibbare Container-Schicht**. Image-Schichten werden zwischen Images geteilt und nur einmal heruntergeladen.
+b) Sie landen in der **beschreibbaren Container-Schicht** und sind **mit dem Container weg**, wenn dieser gelöscht wird.
+c) Weil Docker diese Schichten **beim nächsten Build wiederverwenden** kann. Neu gebaut wird dann nur, was sich geändert hat, und der Build geht schneller.
+@5.8 | 11
+a) Die Option veröffentlicht einen Port nach dem Muster **Host:Container**. Port 8080 des eigenen Rechners führt zu Port 80 im Container, erreichbar unter http://localhost:8080. **Ohne -p ist der Dienst nur innerhalb von Docker erreichbar.**
+b) Ein Volume **speichert Daten dauerhaft** außerhalb des Containers. Wird der Container gelöscht, **bleibt das Volume**, und ein neuer Container mit derselben Option findet die Daten wieder.
+@5.9 | 19
+a) Anwendungen bestehen meist aus **mehreren Diensten**, Odoo braucht zum Beispiel eine PostgreSQL-Datenbank. Compose beschreibt und startet sie gemeinsam.
+b) In der YAML-Datei stehen alle **Dienste, Volumes und Netzwerke**. „Infrastructure as Code“ heißt: Die Umgebung ist als Datei beschrieben und damit **versionierbar und reproduzierbar**.
+c) **Über ihren Namen.** Odoo erreicht die Datenbank zum Beispiel unter „db“.
+@5.10 | 23
+a) - Es **verteilt** Container auf viele Server.
+- Es **skaliert** nach Last.
+- Es **startet ausgefallene Container neu**.
+b) - Images **nur aus vertrauenswürdigen Quellen** nehmen.
+- Images **regelmäßig aktualisieren und scannen**.
+- **Keine Passwörter im Image** speichern.
+@5.11 | 11 und 15
+a) - **-d:** Der Container läuft im Hintergrund.
+- **-p 9000:80:** Port 9000 des Rechners führt zu Port 80 im Container.
+- **-v shopdaten:/daten:** Das Volume „shopdaten“ wird im Container unter /daten eingebunden, die Daten bleiben dauerhaft erhalten.
+b) Unter **http://localhost:9000**.
+@5.12 | 5–6
+a) - **Vorhaben A: virtuelle Maschine**, weil ein anderes Betriebssystem nötig ist.
+- **Vorhaben B: Container**, weil sie in Sekunden starten.
+- **Vorhaben C: virtuelle Maschine**, weil strikte Trennung verlangt ist.
+b) Die **Isolation ist schwächer**, weil sich Container den Kernel teilen.
+@5.13 | 11 und 19
+a) Gestartet wird mit **docker compose up -d**, beendet mit **docker compose down**.
+b) Dienst B erreicht die Datenbank unter dem Namen **db**. Der Browser erreicht die Anwendung auf demselben Rechner unter **http://localhost:8069**.
+@6.1 | 4
+a) - **MIS, Managementinformationssystem:** verdichtete Berichte für wiederkehrende Fragen.
+- **EUS, Entscheidungsunterstützungssystem:** Modelle und Szenarien für schwach strukturierte Probleme.
+- **FUS, Führungsunterstützungssystem:** Überblick und Frühwarnung für die Unternehmensleitung.
+b) - **Strukturiert:** Entscheidungen im Mahnwesen.
+- **Unstrukturiert:** der Eintritt in neue Märkte.
+@6.2 | 5 und 7
+a) BI ist ein **integrierter, unternehmensspezifischer, IT-basierter Gesamtansatz zur betrieblichen Entscheidungsunterstützung**. Die vier Bestandteile:
+- **integriert:** verbindet Daten, Methoden und Werkzeuge.
+- **unternehmensspezifisch:** passt zu Zielen und Strukturen des Unternehmens.
+- **IT-basiert:** nutzt Data Warehouse und Analysewerkzeuge.
+- **Gesamtansatz** zur betrieblichen Entscheidungsunterstützung.
+b) Früher hatte **jedes System eigene Extrakte und eigene Verdichtungen**, die Ergebnisse widersprachen sich. **Single Point of Truth** heißt: Alle Auswertungen greifen auf **dieselbe, bereinigte Datenbasis** zu.
+@6.3 | 8
+a) - **Anfragen:** OLTP kurz, wenige Datensätze, lesen und schreiben. OLAP lang, sehr viele Datensätze, nur lesen.
+- **Zeitbezug:** OLTP aktueller Stand. OLAP Historie über Jahre.
+- **Nutzer:** OLTP Sachbearbeitung, viele gleichzeitig. OLAP Fach- und Führungskräfte, Analysten.
+b) Analytische Abfragen **würden die operativen Antwortzeiten verschlechtern**, die im Dialog kurz sein müssen. Außerdem brauchen Analysen viele Quellen und die Historie, operative Systeme zeigen nur den aktuellen Stand eines Systems.
+c) Durch **In-Memory-Datenbanken** wie SAP HANA, die Analysen direkt auf operativen Daten ermöglichen.
+@6.4 | 13
+a) - **Themenorientiert:** nach Themen wie Kunde, Produkt und Region geordnet, nicht nach Prozessen.
+- **Integriert:** Daten vieler Quellen liegen in einheitlichem Format vor.
+- **Zeitbezogen:** Es gibt eine Historie über Jahre, jeder Wert hat einen Zeitbezug.
+- **Nicht flüchtig:** Einmal geladene Daten werden nur gelesen und nicht überschrieben.
+b) - **Themenorientiert:** Umsatz je Kunde statt Auftragsabwicklung.
+- **Integriert:** eine Kundennummer und eine Mengeneinheit für alle Quellen.
+Weitere Beispiele: Umsatz von Q1 2024 bis Q4 2026 (zeitbezogen), der Stand vom Monatsende bleibt erhalten (nicht flüchtig).
+@6.5 | 15
+a) Die **unzureichende Datenqualität** mit 38 % der Nennungen.
+b) Schlechte Daten **kosten direkt Geld** und **zerstören das Vertrauen in jede Auswertung**. Beispiel der Vorlesung: Kataloge an fehlerhafte Adressen kosten einen Versandhändler 2,5 Mio. € pro Jahr.
+c) Zum Beispiel **keine akzeptierte BI-Strategie** (33 %) und **zu wenig BI-Expertise im Unternehmen** (24 %). Auch die hohe Komplexität der Systemlandschaft (23 %) passt.
+@6.6 | 16
+a) - **Extract:** Daten aus den Quellen auslesen.
+- **Transform:** Daten bereinigen und vereinheitlichen.
+- **Load:** Daten im Data Warehouse speichern.
+b) - **Filterung:** syntaktische und inhaltliche Fehler bereinigen.
+- **Harmonisierung:** Daten betriebswirtschaftlich abstimmen, etwa „PC“, „EA“ und „ST“ einheitlich als Stück führen.
+- **Aggregation:** Daten verdichten, etwa Tages- zu Monatsumsätzen.
+- **Anreicherung:** Kennzahlen berechnen und speichern, etwa den Deckungsbeitrag.
+c) Im **„T“, also in der Transformation**.
+@6.7 | 19–22
+a) - **Fakt:** die Kennzahl in einer Zelle des Würfels, zum Beispiel Menge oder Umsatz.
+- **Dimension:** eine Achse, nach der man auswertet, zum Beispiel Zeit, Produkt oder Region.
+- **Hierarchie:** die Stufen einer Dimension, zum Beispiel Tag → Monat → Quartal → Jahr.
+b) In der Mitte steht die **Faktentabelle** mit den Kennzahlen und je einem Schlüssel pro Dimension. Außen liegen die **Dimensionstabellen**, jede mit ihrer ganzen Hierarchie in einer Tabelle (denormalisiert).
+c) Beim Snowflake-Schema sind die **Dimensionen normalisiert**: Hierarchiestufen stehen in eigenen Tabellen. Folgen: **weniger Redundanz**, aber **mehr Tabellen und mehr Joins** bei jeder Abfrage.
+@6.8 | 23
+a) - **Drill-Down:** von verdichteten zu detaillierten Daten, zum Beispiel vom Quartal auf die Monate.
+- **Roll-Up:** Daten entlang der Hierarchie verdichten, zum Beispiel von Städten auf Vertriebsgebiete.
+b) - **Slice:** eine Scheibe herausschneiden, indem man **eine Dimension festlegt**, zum Beispiel nur Mai 2026.
+- **Dice:** einen **Teilwürfel** herausschneiden, zum Beispiel E-Bikes in NRW im 1. Quartal.
+c) Der Würfel wird **gedreht**, Dimensionen werden vertauscht. Zum Beispiel stehen danach die Regionen in den Zeilen und die Monate in den Spalten.
+@6.9 | 25 und 28
+a) Data Mining ist die **(teil-)automatische Suche nach Mustern in großen Datenbeständen**. Die Muster sollen **gültig, neu, (potenziell) nützlich und verständlich** sein.
+b) **OLAP prüft die Fragen der Nutzer** (hypothesengetrieben). **Data Mining sucht selbst nach Mustern** (datengetrieben).
+c) **Ist ein Itemset selten, sind auch alle seine Obermengen selten.** Sie müssen gar nicht erst gezählt werden. Durch dieses Abschneiden (Pruning) zählt der Algorithmus nur Kandidaten aus häufigen Mengen, das macht ihn effizient.
+@6.10 | 27 und 31
+a) - **Support (Wie häufig?):** Anteil aller Bons, die X und Y enthalten.
+- **Konfidenz (Wie verlässlich?):** Anteil der Bons mit X, die auch Y enthalten.
+- **Lift (Besser als Zufall?):** Konfidenz geteilt durch den Support von Y, also der Faktor gegenüber dem Zufall.
+b) - **Größer als 1:** positiver Zusammenhang.
+- **Gleich 1:** kein Zusammenhang.
+- **Kleiner als 1:** negativer Zusammenhang.
+c) Weil sich **Y ohnehin oft verkauft** und die Konfidenz dann täuscht. Beispiel: Helm → Schloss hat 75 % Konfidenz, aber nur Lift 0,9, weil Schlösser in 5 von 6 Bons liegen. Die Regel ist schwächer als der Zufall, eine „Scheinregel“.
+@6.11 | 27
+a) Support = 4 / 10 = **40 %**.
+b) Konfidenz = 4 / 5 = **80 %**.
+c) Anteil der Bons mit Handschuhen = 8 / 10 = 80 %. Lift = 80 % / 80 % = **1,0**. Es besteht **kein Zusammenhang**: Spatenkäufer nehmen Handschuhe genauso oft wie alle anderen.
+@6.12 | 15
+a) 200.000 · 2 = 400.000 Kataloge pro Jahr. Davon 5 % = **20.000 Kataloge**.
+b) 20.000 · 4 € = **80.000 € pro Jahr**.
+@6.13 | 19 und 23
+a) - **Schritt A: Drill-Down**, von verdichteten zu detaillierten Daten.
+- **Schritt B: Slice**, eine Dimension wird festgelegt.
+- **Schritt C: Roll-Up**, entlang der Hierarchie verdichtet.
+- **Schritt D: Pivotierung**, Dimensionen werden vertauscht.
+b) **Fakt:** Umsatz. **Dimensionen:** Zeit, Produkt und Filiale.
