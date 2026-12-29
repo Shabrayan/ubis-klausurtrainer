@@ -8,9 +8,12 @@ Die Lösungen sind mit KI nach den Vorlesungsfolien erstellt und nennen jeweils 
 
 Lernfortschritt und eigene Antworten bleiben im jeweiligen Browser.
 
+Die Schriften in `schriften/` (Gabarito, Figtree, Caveat) stehen unter der SIL Open Font License.
+
 ## Inhalte ändern
 
 - Lösungen: `quelle/loesungen-*.txt`
 - Schnelltest: `quelle/quiz.txt`
+- Sätze nach einem Test: `saetze.js` (wirkt sofort, ohne Bauen)
 
-Danach `python3 quelle/build.py <Fragenkatalog.pdf>` ausführen (braucht `pdftotext`). Das erzeugt `fragen.json` und `quiz.json` neu.
+Nach Änderungen in `quelle/` `python3 quelle/build.py <Fragenkatalog.pdf>` ausführen (braucht `pdftotext`). Das erzeugt `fragen.json` und `quiz.json` neu.
