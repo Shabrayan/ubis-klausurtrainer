@@ -1,0 +1,276 @@
+@1.1
+a) Integrierte Datenhaltung bedeutet, dass alle betrieblichen Anwendungen auf **einen gemeinsamen, logisch zentralen Datenbestand** zugreifen, statt eigene Dateien oder Datenbanken zu pflegen. Eine Information, die der Vertrieb erfasst, steht damit sofort auch Lager, Produktion und Buchhaltung zur Verfügung.
+b) - **Einmalige Speicherung (Redundanzfreiheit):** Jede Information wird nur einmal erfasst und an einer Stelle gepflegt.
+- **Gemeinsame Nutzung:** Alle berechtigten Anwendungen und Bereiche greifen auf denselben aktuellen Bestand zu.
+! Prüfe, mit welchen Worten die Folien die zwei Eigenschaften benennen.
+@1.2
+a) Integration lässt sich beschreiben nach **Gegenstand**, **Richtung**, **Reichweite** und **Umfang**.
+b) - **Richtung:** horizontal (entlang der Wertschöpfungskette) und vertikal (von den operativen Systemen zu den Planungs- und Kontrollsystemen).
+- **Umfang:** Teilintegration (nur einzelne Bereiche oder Systeme) und Vollintegration (alle Bereiche).
+c) **Innerbetrieblich** (innerhalb eines Unternehmens, auch bereichsübergreifend) und **zwischenbetrieblich** (über Unternehmensgrenzen hinweg, etwa mit Lieferanten und Kunden).
+! Die Ausprägungen des Umfangs heißen je nach Quelle anders. In der Literatur steht als vierte Dimension oft der Automationsgrad mit Voll- und Teilautomation.
+@1.3
+a) Ein Informationssystem ist ein **soziotechnisches System**: Technik wirkt nur, wenn sie zu Abläufen, Menschen und Zielen passt. Ein technisch gutes System bringt keinen Nutzen, wenn Prozesse unklar sind, Mitarbeitende es nicht annehmen oder das Management es nicht unterstützt. Man braucht daher auch Verständnis für Organisation und Management.
+b) - **Organisation:** zum Beispiel Geschäftsprozesse, Aufbauorganisation oder Unternehmenskultur.
+- **Management:** zum Beispiel Strategie, Führung oder Entscheidungen über Ressourcen.
+- **Technik:** zum Beispiel Hardware, Software, Datenhaltung oder Netzwerke.
+@1.4
+a) SCM ist die **unternehmensübergreifende Planung, Steuerung und Kontrolle** der Material-, Informations- und Geldflüsse entlang der ganzen Lieferkette, vom Rohstofflieferanten bis zum Endkunden. Ziel ist eine abgestimmte Kette mit niedrigen Beständen, kurzen Durchlaufzeiten und hoher Lieferfähigkeit.
+b) SRM betrachtet nur einen Ausschnitt davon, nämlich die **Beziehungen des Unternehmens zu seinen Lieferanten**. Es unterstützt Auswahl, Bewertung, Zusammenarbeit und Bestellprozesse. SCM betrachtet die gesamte Kette, SRM die Beschaffungsseite.
+@1.5
+a) CRM zielt auf den Aufbau und die Pflege **langfristiger, profitabler Kundenbeziehungen**. Marketing, Vertrieb und Service werden dafür auf den Kunden ausgerichtet.
+b) - **Kundenzufriedenheit** erhöhen.
+- **Kundenbindung** stärken.
+c) CRM blickt auf die **Absatzseite**, also zu den Kunden, SRM auf die **Beschaffungsseite**, also zu den Lieferanten.
+! Prüfe die Formulierung der zwei Ziele. Möglich ist auch „neue Kunden gewinnen und bestehende binden“.
+@1.6
+a) - **Vorhaben A: SRM.** Es geht um die Beziehung zu den Lieferanten und um Bestellprozesse.
+- **Vorhaben B: CRM.** Es geht um Zufriedenheit und Bindung der Kunden, hier der Möbelhäuser.
+- **Vorhaben C: SCM.** Mehrere Partner stimmen die ganze Lieferkette gemeinsam ab.
+b) Die Reichweite ist **zwischenbetrieblich** (überbetrieblich), weil Zulieferer, Spedition und Möbelhäuser rechtlich selbstständige Unternehmen sind und die Planung über die Grenzen der Möbelwerk Lindau GmbH hinausgeht.
+@2.1
+a) - **Firmitas (Festigkeit):** Software läuft stabil und zuverlässig, auch unter Last und bei Fehlern.
+- **Utilitas (Nützlichkeit):** Software erfüllt die Anforderungen ihrer Nutzer.
+- **Venustas (Schönheit):** Software ist klar und verständlich aufgebaut und angenehm zu bedienen.
+b) Die Architektur beschreibt die grundlegende Organisation eines Systems durch:
+- seine **Komponenten** (Bausteine),
+- deren **Beziehungen** zueinander und zur Umgebung,
+- die **Prinzipien**, nach denen das System entworfen und weiterentwickelt wird.
+c) Architekturentscheidungen fallen früh, wirken auf das ganze System und lassen sich **später nur mit hohem Aufwand ändern**. Sie bestimmen außerdem Qualitäten wie Leistung, Sicherheit und Wartbarkeit.
+@2.2
+a) - **Geschäftsseite:** Geschäftsarchitektur.
+- **IT-Seite:** Anwendungsarchitektur, Softwarearchitektur und Plattformarchitektur.
+b) - **Geschäftsarchitektur:** legt Ziele, Geschäftsprozesse, Organisation und Zuständigkeiten fest.
+- **Anwendungsarchitektur:** legt fest, welche Anwendungen es gibt, welche Aufgaben und Daten sie haben und wie sie zusammenspielen.
+- **Softwarearchitektur:** legt den inneren Aufbau einer einzelnen Anwendung aus Bausteinen und Schnittstellen fest.
+- **Plattformarchitektur:** legt die technische Basis fest, also Server, Betriebssysteme, Datenbanken und Netze.
+@2.3
+a) - **Funktionale Anforderungen** sagen, **was** das System tun soll, etwa „Kunden können Rechnungen herunterladen“.
+- **Nicht-funktionale Anforderungen** sagen, **wie gut** es das tun soll, etwa „Antwort in unter einer Sekunde“.
+- **Rahmenbedingungen** sind Vorgaben, die den Lösungsraum einschränken und nicht verhandelbar sind, etwa Gesetze, Budget oder eine vorgegebene Plattform.
+b) Vier typische Beispiele: **Verfügbarkeit, Performance, Sicherheit und Wartbarkeit**. Weitere sind Skalierbarkeit, Benutzbarkeit und Portabilität.
+c) Häufig in **Service Level Agreements (SLAs)**, zum Beispiel als zugesagte Verfügbarkeit von 99,9 %.
+! Zu c) prüfen: Je nach Foliensatz kann auch das Lasten- oder Pflichtenheft gemeint sein.
+@2.4
+a) Ein System kann alle Funktionen bieten und trotzdem unbrauchbar sein, weil es zu langsam, unsicher, instabil oder kaum änderbar ist. Erst die **nicht-funktionalen Anforderungen** machen es im Alltag nutzbar und langfristig bezahlbar, und genau diese hängen stark von der Architektur ab.
+b) Zum Beispiel: Sie ist **verständlich**, **änderbar bzw. erweiterbar** und **robust**. Technisch zeigt sich das an loser Kopplung und hohem Zusammenhalt der Bausteine.
+c) - **Modularisierung:** Das System wird in überschaubare Bausteine mit klarer Aufgabe zerlegt.
+- **Information Hiding:** Ein Baustein verbirgt sein Innenleben und ist nur über seine Schnittstelle nutzbar.
+- **Layering:** Bausteine werden in Schichten geordnet, wobei eine Schicht nur die Dienste der darunterliegenden nutzt.
+@2.5
+a) Der **Hochbauarchitekt** plant ein einzelnes Gebäude; das entspricht der Softwarearchitektur einer Anwendung. Der **Stadtplaner** legt fest, wie Gebäude, Straßen und Versorgung zusammenpassen und sich die Stadt entwickelt; das entspricht der Unternehmensarchitektur, die die gesamte Anwendungslandschaft betrachtet.
+b) **EA** ist der Gegenstand: die Struktur des Unternehmens mit Geschäftsprozessen, Anwendungen und Technik sowie ihre Beschreibung. **EAM** ist die Managementaufgabe: der laufende Prozess, mit dem diese Architektur dokumentiert, geplant, gesteuert und weiterentwickelt wird.
+c) Die EA ist **Vermittlerin und Bindeglied**. Sie schafft eine gemeinsame Sprache, übersetzt Geschäftsziele in Anforderungen an die IT und macht sichtbar, welche IT welchen Prozess unterstützt (Business-IT-Alignment).
+@2.6
+a) Drei Beispiele:
+- die Ist-Architektur dokumentieren und bewerten,
+- die Soll-Architektur und den Weg dorthin (Roadmap) planen,
+- Standards und Prinzipien festlegen und Projekte darauf prüfen.
+b) Sie sind **nicht für die Architektur einzelner Softwaresysteme** zuständig, also nicht für deren inneren Aufbau, Entwurf und Programmierung. Das ist Aufgabe der Softwarearchitekten.
+@2.7
+a) Sie geben einen **Ordnungsrahmen**: Begriffe, Sichten, Vorgehen und Vorlagen, um eine Unternehmensarchitektur strukturiert und vollständig zu beschreiben und zu entwickeln. Man muss die Methode nicht selbst erfinden.
+b) Das Zachman-Framework ist eine **Matrix mit sechs Spalten und sechs Zeilen**.
+- **Spalten:** die Fragen Was, Wie, Wo, Wer, Wann und Warum.
+- **Zeilen:** die Perspektiven der Beteiligten, vom Planer über Eigentümer, Designer und Entwickler bis zum laufenden System.
+- Jede **Zelle** enthält die passende Beschreibung. Das Framework ordnet, gibt aber kein Vorgehen vor.
+c) Kern von TOGAF ist die **Architecture Development Method (ADM)**, ein Kreislauf aus Phasen von der Architekturvision bis zum Änderungsmanagement. In der Mitte steht das **Requirements Management** (Anforderungsmanagement), das alle Phasen begleitet.
+@2.8
+a) - **Zerlegung in Sichten:** Ein Prozess wird getrennt nach Organisation, Daten, Funktionen, Leistung und Steuerung betrachtet.
+- **Zerlegung in Beschreibungsebenen:** Jede Sicht wird schrittweise von der Fachlichkeit bis zur Technik beschrieben.
+b) Die fünf Sichten sind **Organisationssicht, Datensicht, Funktionssicht, Leistungssicht und Steuerungssicht**. Die Steuerungssicht führt die anderen vier wieder zusammen und zeigt den Ablauf: wer wann welche Funktion mit welchen Daten ausführt und welche Leistung entsteht, zum Beispiel als ereignisgesteuerte Prozesskette (EPK).
+c) **Fachkonzept → DV-Konzept → Implementierung.**
+@2.9
+a) - **EAM** plant und steuert die gesamte Unternehmensarchitektur langfristig und strategisch („Welche IT brauchen wir?“). Framework: **TOGAF**.
+- **ITSM** sorgt dafür, dass IT-Dienste im Alltag zuverlässig erbracht werden („Läuft die IT wie vereinbart?“). Framework: **ITIL**.
+b) Die TCO betrachtet **alle Kosten eines IT-Systems über seinen gesamten Lebenszyklus**, von der Anschaffung über Betrieb und Support bis zur Ablösung. Dazu gehören direkte und indirekte Kosten.
+c) Zum Beispiel **Hardware und Software**, **Betrieb und Administration** sowie **Support und Schulung**. Als indirekter Block kommen Ausfallzeiten hinzu.
+! Zu c) prüfen, wie die Folien die Kostenblöcke benennen.
+@2.10
+a) Es beschreibt die **Aufbaustruktur** eines Systems: welche aktiven und passiven Bestandteile es gibt und wie sie verbunden sind. Es zeigt keinen zeitlichen Ablauf. Bausteine:
+- **Akteure** (eckig): aktive Elemente, die etwas tun, Menschen oder Systeme.
+- **Speicher** (rund): passive Elemente, die Daten halten.
+- **Kanäle:** Verbindungen, über die kommuniziert oder zugegriffen wird.
+b) Ein **Kommunikationskanal** verbindet Akteur mit Akteur; darüber tauschen sie Nachrichten aus. Ein **Zugriffskanal** verbindet Akteur mit Speicher; darüber liest oder schreibt der Akteur Daten, die Pfeilrichtung zeigt den Datenfluss.
+c) Eckige und runde Elemente **wechseln sich immer ab**. Zwei Akteure sind nie direkt verbunden, sondern über einen Kanal (kleiner Kreis) oder Speicher. Zwei Speicher sind ebenfalls nie direkt verbunden, weil nur ein Akteur Daten bewegen kann.
+@2.11
+a) - **Aussage A: funktionale Anforderung**, denn sie beschreibt, was das Portal kann.
+- **Aussage B: nicht-funktionale Anforderung**, denn sie beschreibt eine Qualität (Verfügbarkeit).
+- **Aussage C: Rahmenbedingung**, denn die Plattform ist fest vorgegeben.
+b) Zum Beispiel **Sicherheit**: Kundendaten werden verschlüsselt übertragen und sind vor fremdem Zugriff geschützt. Ebenso richtig sind kurze Antwortzeiten oder einfache Bedienbarkeit.
+@2.12
+a) - **Schwäche A: Anwendungsarchitektur.** Die Verteilung von Daten auf Anwendungen ist schlecht geregelt.
+- **Schwäche B: Plattformarchitektur.** Es geht um Server und Betriebssysteme.
+- **Schwäche C: Geschäftsarchitektur.** Es fehlt eine Zuständigkeit im Prozess.
+- **Schwäche D: Softwarearchitektur.** Es geht um den inneren Aufbau eines Programms.
+b) **Softwarearchitekten**, weil der innere Aufbau eines einzelnen Programms betroffen ist und nicht die Anwendungslandschaft.
+@2.13
+a) - **A, Mitarbeiterin: Akteur**, sie handelt aktiv.
+- **B, Buchungssystem: Akteur**, es verarbeitet aktiv Daten.
+- **C, Kundendatenbank: Speicher**, sie hält Daten passiv.
+b) A und B verbindet ein **Kommunikationskanal** (Akteur mit Akteur). B und C verbindet ein **Zugriffskanal** (Akteur mit Speicher), hier in beide Richtungen, weil gelesen und geschrieben wird.
+@2.14
+a) - **Akteure:** Fahrlehrerin, Terminprogramm, Abrechnungsprogramm.
+- **Speicher:** Termindatenbank, Rechnungsablage.
+b) So sieht das Diagramm aus. Pfeil zum Speicher heißt schreiben, Pfeil vom Speicher weg heißt lesen.
+[fmc]
+- Fahrlehrerin – Terminprogramm: Kommunikationskanal.
+- Terminprogramm – Termindatenbank: Zugriffskanal, lesen und schreiben.
+- Abrechnungsprogramm – Termindatenbank: Zugriffskanal, nur lesen.
+- Abrechnungsprogramm – Rechnungsablage: Zugriffskanal, nur schreiben.
+c) Die Regel ist erfüllt: Zwischen je zwei eckigen Akteuren liegt ein runder Kanal oder Speicher, und kein Speicher ist direkt mit einem anderen verbunden. Die Programme tauschen Daten über die **Termindatenbank** aus.
+@3.1
+a) Vier typische Folgen:
+- **Redundante Daten**, weil dieselben Daten mehrfach gepflegt werden.
+- **Widersprüche (Inkonsistenzen)** zwischen den Systemen.
+- **Medienbrüche und Doppelerfassung**, die Zeit kosten und Fehler erzeugen.
+- **Fehlender Gesamtüberblick**, sodass Auswertungen mühsam und Entscheidungen unsicher sind.
+b) Alle Bereiche arbeiten mit **einem System und einer gemeinsamen Datenbasis**. Daten werden einmal erfasst und stehen überall sofort zur Verfügung, und Prozesse laufen ohne Medienbruch über Abteilungsgrenzen hinweg.
+@3.2
+a) - **Datenintegration:** Mehrere Funktionen nutzen denselben Datenbestand.
+- **Funktionsintegration:** Zuvor getrennte Funktionen werden in einem System zusammengeführt und aufeinander abgestimmt.
+- **Prozessintegration:** Alle Schritte eines Geschäftsprozesses werden durchgängig verbunden, sodass ein Schritt den nächsten auslöst.
+b) - **Daten:** Vertrieb und Buchhaltung verwenden denselben Kundenstammsatz.
+- **Funktionen:** Bei der Auftragserfassung prüft das System zugleich Verfügbarkeit und Kreditlimit.
+- **Prozess:** Der Auftrag läuft vom Kundenauftrag über Lieferung und Rechnung bis zum Zahlungseingang durch.
+@3.3
+a) **Horizontale Integration** verbindet Funktionen auf derselben Ebene entlang der Wertschöpfungskette. **Vertikale Integration** verbindet die Ebenen: Operative Daten werden nach oben verdichtet und versorgen Kontroll- und Planungssysteme.
+b) - **Horizontal:** Beschaffung, Produktion und Vertrieb arbeiten im selben Auftragsablauf.
+- **Vertikal:** Einzelne Umsatzbuchungen werden zu einem Monatsbericht für die Vertriebsleitung verdichtet.
+c) - **Operative Ebene:** Transaktionssysteme, also ERP mit Administrations- und Dispositionssystemen.
+- **Managementebene:** Managementinformationssysteme (MIS) und Entscheidungsunterstützungssysteme (EUS).
+- **Strategische Ebene:** Führungsunterstützungssysteme (FUS).
+@3.4
+a) - **MRP:** Materialbedarfsplanung, also welche Teile wann in welcher Menge gebraucht werden.
+- **MRP II:** Hinzu kommen Kapazitäten, Produktionsplanung und finanzielle Größen.
+- **ERP:** Hinzu kommen alle übrigen Bereiche wie Rechnungswesen, Personal und Vertrieb auf einer gemeinsamen Datenbasis.
+- **ERP II:** Hinzu kommt die Öffnung nach außen zu Kunden und Lieferanten, etwa mit CRM und SCM über das Internet.
+b) ERP integriert **innerhalb** des Unternehmens. ERP II integriert **über die Unternehmensgrenze hinweg** und bezieht Geschäftspartner ein.
+@3.5
+a) Ein ERP-System ist eine **integrierte betriebliche Standardsoftware**, die die wesentlichen Geschäftsprozesse und Ressourcen eines Unternehmens bereichsübergreifend auf einer gemeinsamen Datenbasis plant, steuert und abwickelt.
+b) Zum Beispiel:
+- **gemeinsame Datenbasis**,
+- **modularer Aufbau** nach Funktionsbereichen,
+- **Prozessorientierung** über Bereiche hinweg,
+- **Anpassbarkeit** der Standardsoftware durch Customizing.
+Weitere Merkmale sind Echtzeitverarbeitung, Mandantenfähigkeit und Branchenneutralität.
+@3.6
+a) Von oben nach unten:
+- **Präsentationsschicht:** stellt Masken und Berichte dar und nimmt Eingaben entgegen.
+- **Anpassungsschicht:** passt den Standard an das Unternehmen an.
+- **Anwendungsschicht:** enthält die Geschäftslogik der Module.
+- **Datenhaltungsschicht:** speichert alle Daten zentral und konsistent.
+b) Die **Anpassungsschicht**, und zwar durch **Customizing** (Einstellen von Parametern, zum Beispiel Organisationsstruktur oder Nummernkreise) und durch ergänzende Erweiterungen.
+! Namen und Reihenfolge der vier Schichten weichen in der Literatur ab. Übernimm die Bezeichnungen der Folien.
+@3.7
+a) - **Organisationsdaten:** zum Beispiel Werk oder Buchungskreis.
+- **Stammdaten:** zum Beispiel Kunde, Lieferant oder Material.
+- **Bestandsdaten:** zum Beispiel Lagerbestand oder Kontostand.
+- **Bewegungsdaten:** zum Beispiel Bestellung oder Rechnung.
+b) **Langfristig** angelegt sind Organisations- und Stammdaten. **Kurzfristig** im laufenden Betrieb entstehen Bestands- und Bewegungsdaten.
+c) Stammdaten werden in **vielen Vorgängen immer wieder verwendet**. Ein falscher Preis oder eine falsche Anschrift pflanzt sich in jede Bestellung, Lieferung und Rechnung fort, bis der Fehler an der Quelle behoben ist.
+@3.8
+a) Ein Geschäftsprozess ist eine **Folge logisch zusammenhängender Aktivitäten**, die ein für den Kunden wertvolles Ergebnis erzeugt. Merkmale:
+- Er hat einen **definierten Anfang und ein definiertes Ende** (Auslöser und Ergebnis).
+- Er besteht aus **verknüpften Aktivitäten**, meist über Abteilungsgrenzen hinweg.
+- Er schafft einen **Wert** für einen internen oder externen Kunden.
+b) **Lieferantenauswahl → Bestellung → Wareneingang → Rechnungsprüfung → Zahlung.**
+! Prüfe, welche drei Merkmale die Folien nennen.
+@3.9
+a) **Implizite** Prozesse stecken fest im Programmcode und in den Einstellungen des Systems; der Ablauf ist nirgends als eigenes Modell sichtbar. **Explizite** Prozesse liegen als Prozessmodell vor, das eine Workflow- oder Process-Engine ausführt.
+b) - **Implizit, Vorteil:** Erprobte Abläufe sind sofort nutzbar.
+- **Implizit, Nachteil:** Änderungen sind aufwendig, und der Ablauf ist schwer zu durchschauen.
+- **Explizit, Vorteil:** Der Ablauf ist sichtbar und lässt sich am Modell leichter ändern.
+c) Typisch ist die **implizite Form**.
+@3.10
+a) - **On-Premise:** Das Unternehmen betreibt das System selbst im eigenen Rechenzentrum. Die Anpassbarkeit ist am größten, der eigene Aufwand auch.
+- **Hosting/Private Cloud:** Ein Dienstleister betreibt ein eigenes System für das Unternehmen. Es bleibt weitgehend anpassbar.
+- **Public Cloud (SaaS):** Der Anbieter betreibt eine gemeinsame Umgebung für viele Kunden und spielt Updates ein. Die Anpassung ist auf Konfiguration und vorgesehene Erweiterungen begrenzt.
+b) Eine Änderung entsteht im **Entwicklungssystem**, wird im **Test- bzw. Qualitätssicherungssystem** geprüft und erst nach Freigabe in das **Produktivsystem** übernommen. Direkt im Produktivsystem wird nicht geändert.
+@3.11
+a) - **A, Werk Koblenz: Organisationsdaten.**
+- **B, Lieferant Glaswerk Nord: Stammdaten.**
+- **C, 400 Kisten auf Lager: Bestandsdaten.**
+- **D, Bestellung über 2.000 Flaschen: Bewegungsdaten.**
+b) **Langfristig** angelegt sind A und B. **Im laufenden Betrieb** entstehen C und D.
+@3.12
+a) - **Wunsch A: Customizing.** Ein Nummernkreis ist eine vorgesehene Einstellung.
+- **Wunsch B: Erweiterung.** Ein Zusatzfeld ergänzt den Standard an vorgesehener Stelle.
+- **Wunsch C: Modifikation.** Der Standardcode selbst wird geändert.
+- **Wunsch D: Eigenentwicklung.** Es entsteht ein neues, eigenes Programm.
+b) Bei **Wunsch C**, weil ein neues Release den geänderten Standardcode überschreiben oder unverträglich machen kann und die Änderung dann geprüft und nachgezogen werden muss.
+@3.13
+a) **Kundenauftrag (B) → Fertigungsauftrag (D) → Lieferschein (C) → Rechnung (A).**
+b) Der Fertigungsauftrag lautet über 500 − 300 = **200 Kisten** und entsteht in der **Produktion**.
+c) Zum Beispiel: Mit dem Warenausgang wird der **Lagerbestand automatisch verringert**. Zugleich wird der Wert in der Buchhaltung fortgeschrieben, und die Rechnung kann erstellt werden.
+@4.1
+a) **Integrierte Standardsoftware** kommt aus einer Hand und hat von Anfang an eine gemeinsame Datenbasis und abgestimmte Module. **Unabhängige Anwendungssysteme** wurden getrennt entwickelt oder gekauft, haben eigene Daten, Techniken und Begriffe und kennen einander nicht.
+b) EAI setzt **zwischen den unabhängigen Anwendungssystemen** an. Sie verbindet bestehende Systeme nachträglich, ohne sie zu ersetzen.
+@4.2
+a) **Ex ante** heißt: Integration wird **vor bzw. bei der Entwicklung** eingeplant. **Ex post** heißt: Bereits vorhandene Systeme werden **nachträglich** verbunden.
+b) Das ERP-System „aus einem Guss“ ist **Ex-ante-Integration**, EAI ist **Ex-post-Integration**.
+@4.3
+a) **Technische Integration** sorgt dafür, dass Systeme Daten überhaupt austauschen können: Protokolle, Formate, Schnittstellen. **Semantische Integration** sorgt dafür, dass beide Seiten die Daten **gleich verstehen**.
+b) System A sendet „Menge = 10“ und meint Kartons, System B versteht Stück. Die Übertragung klappt technisch, die Bedeutung ist aber falsch, und es wird zu wenig geliefert. Man muss die Einheit mitliefern und umrechnen.
+c) Die Systeme unterscheiden sich in Technik, Datenmodellen und Begriffen. Jeder Unterschied muss **gefunden, fachlich geklärt, umgesetzt, getestet und bei jeder Änderung gepflegt** werden. Vor allem die semantische Klärung lässt sich kaum automatisieren.
+@4.4
+a) Die Kontoführung läuft auf einem **alten, gewachsenen System**, das zentral wichtig ist, aber schwer zu ändern. Neue Anwendungen und Kanäle wie das Online-Banking brauchen seine Daten und Funktionen, das Altsystem ist dafür nicht ausgelegt.
+b) - **Ablösen:** Das Altsystem wird durch ein neues ersetzt. Dafür spricht eine moderne, einheitliche Lösung; dagegen sprechen hohe Kosten und hohes Risiko.
+- **Integrieren:** Das Altsystem bleibt und wird über EAI angebunden. Dafür spricht, dass die Investition erhalten bleibt und es schneller geht; dagegen, dass die Altlast weiterbesteht.
+! Dieses Beispiel stammt direkt aus den Folien, und die Datei mit den Fragen beschreibt es nicht. Die Antwort hier ist eine Vermutung und muss mit dem Foliensatz 4 abgeglichen werden.
+@4.5
+a) Ziel ist, unabhängig entstandene Anwendungssysteme so zu verbinden, dass sie **Geschäftsprozesse durchgängig unterstützen**, als wären sie ein einziges System.
+b) EAI kann man nicht einfach kaufen und installieren. Sie ist ein **Gesamtansatz aus Methoden, Architektur, Organisation und Werkzeugen**. Produkte wie Integrationsplattformen helfen bei der Umsetzung, ersetzen aber nicht die fachliche und organisatorische Arbeit.
+c) Der Umfang ist gewachsen: vom **Datenaustausch zwischen einzelnen Anwendungen** im Unternehmen über die Integration ganzer **Geschäftsprozesse** bis zur Integration mit **Geschäftspartnern** über die Unternehmensgrenze hinweg.
+! Zu c) prüfen, welche Entwicklungsschritte die Folien nennen.
+@4.6
+a) Alle Systeme sind nur mit einer **zentralen Drehscheibe** verbunden. Ein System gibt seine Nachricht dort ab, und die Drehscheibe leitet sie an die richtigen Empfänger weiter. Die Systeme müssen einander nicht kennen.
+b) - **Transformation:** Sie übersetzt Formate und Bedeutungen zwischen den Systemen.
+- **Prozesssteuerung und Überwachung:** Sie steuert Abläufe über mehrere Systeme und protokolliert sie.
+c) **Daten, Funktionen, Prozesse** und **Präsentation (Benutzeroberfläche)**.
+! Zu c) prüfen: Je nach Quelle stehen statt der Präsentation auch Objekte, Methoden oder Programme.
+@4.7
+a) - **Flexibilität:** Neue Systeme, Prozesse und Partner lassen sich schneller anbinden.
+- **Investitionsschutz:** Bewährte Altsysteme bleiben nutzbar.
+- **Durchgängige Prozesse und Kundenorientierung:** Informationen aus allen Systemen stehen zusammen bereit, etwa für einen einheitlichen Blick auf den Kunden.
+Ebenfalls passend ist die geringere Abhängigkeit von einzelnen Herstellern.
+b) Vorhandene Anwendungen, in denen viel Geld und Fachwissen steckt, werden **weiterverwendet und angebunden, statt vorzeitig ersetzt**.
+@4.8
+a) - **Kosten:** Weniger manuelle Doppelerfassung senkt die Prozesskosten.
+- **Zeit:** Daten fließen automatisch, dadurch werden Durchlaufzeiten kürzer.
+- **Qualität:** Daten sind einheitlich und aktuell, dadurch passieren weniger Fehler.
+b) - **Weniger Schnittstellen**, also geringerer Entwicklungs- und Wartungsaufwand.
+- **Wiederverwendung und zentrale Überwachung** der Schnittstellen.
+@4.9
+a) - **Punkt-zu-Punkt:** Jedes System ist direkt mit jedem Partner verbunden.
+- **Hub & Spoke:** Alle Systeme sind über einen zentralen Vermittler verbunden.
+- **Bus:** Alle Systeme hängen an einer gemeinsamen Kommunikationsinfrastruktur, die Vermittlungslogik liegt verteilt an den Anschlüssen.
+b) - **Punkt-zu-Punkt:** Vorteil: einfach und schnell bei wenigen Systemen. Nachteil: Die Zahl der Schnittstellen wächst quadratisch.
+- **Hub & Spoke:** Vorteil: wenige Schnittstellen und zentrale Steuerung. Nachteil: Der Hub kann zum Engpass oder Single Point of Failure werden.
+- **Bus:** Vorteil: gut skalierbar und ausfallsicherer. Nachteil: aufwendiger Aufbau, braucht einheitliche Standards und ist schwerer zu überwachen.
+@4.10
+a) - **Prozessmanagement:** steuert Geschäftsprozesse über mehrere Systeme hinweg.
+- **Nachrichtenmanagement:** transformiert Nachrichten und leitet sie an die richtigen Empfänger (Routing).
+- **Middleware:** transportiert die Nachrichten zuverlässig.
+- **Adapter:** binden die einzelnen Anwendungssysteme technisch an.
+b) **Metadaten** beschreiben Datenformate, Regeln, Systeme und Abläufe. **Zusatzdienste** übernehmen Sicherheit, Überwachung, Administration und Entwicklungswerkzeuge. Beide wirken **quer über alle Schichten**.
+c) - **Prozessmanagement:** zum Beispiel Camunda.
+- **Nachrichtenmanagement:** zum Beispiel Apache Camel oder RabbitMQ.
+! Zu c) prüfen, welche Werkzeuge in den Folien stehen.
+@4.11
+a) - **Punkt-zu-Punkt:** 5 · 4 / 2 = **10 Schnittstellen**.
+- **Hub & Spoke:** **5 Schnittstellen**.
+b) - **Punkt-zu-Punkt:** 10 · 50.000 € = **500.000 €**.
+- **Hub & Spoke:** 5 · 50.000 € = **250.000 €**.
+c) - **Punkt-zu-Punkt:** 10 · 10.000 € = **100.000 € pro Jahr**.
+- **Hub & Spoke:** 5 · 10.000 € = **50.000 € pro Jahr**.
+@4.12
+a) - **Unterschied A: semantisch.** Dieselbe Zahl bedeutet Cent oder Euro.
+- **Unterschied B: technisch.** Dateiaustausch und REST sind verschiedene Zugangswege.
+- **Unterschied C: semantisch.** Der Begriff „Kunde“ hat zwei Bedeutungen.
+b) **Ein Adapter.** Er bindet ein einzelnes System über dessen Schnittstelle an. Das Prozessmanagement steuert dagegen den Ablauf über die Systeme hinweg.
+@4.13
+a) - **Punkt-zu-Punkt:** 4 · 3 / 2 = **6 Schnittstellen**.
+- **Hub & Spoke:** **4 Schnittstellen**.
+b) - **Punkt-zu-Punkt:** 7 · 6 / 2 = **21 Schnittstellen**.
+- **Hub & Spoke:** **7 Schnittstellen**.
+c) **Hub & Spoke**, weil die Zahl der Schnittstellen nur von 4 auf 7 steigt, während sie bei Punkt-zu-Punkt von 6 auf 21 wächst.
